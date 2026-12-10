@@ -3,60 +3,134 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZUXO - Essentials In Black</title>
+<title>ZIKO.BD - Premium Streetwear Bangladesh</title>
+<meta name="description" content="ZIKO.BD - Premium Black T-Shirt, Hoodie, Sneaker in Bangladesh. Cash on Delivery, bKash, Nagad.">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-  body{background:#000;color:#fff}
-  header{position:sticky;top:0;background:#000;border-bottom:1px solid #222;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-size:28px;font-weight:900;letter-spacing:4px}
-  nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
-  .hero{padding:70px 20px;text-align:center;background:#fff;color:#000}
-  .hero h1{font-size:52px;letter-spacing:8px;line-height:1}
-  .btn{background:#000;color:#fff;padding:14px 28px;border:none;font-weight:700;cursor:pointer;border-radius:999px}
-  .btn-white{background:#fff;color:#000;border:2px solid #000}
-  .section{padding:40px 20px;max-width:1100px;margin:auto}
-  .section h2{font-size:26px;letter-spacing:3px;margin-bottom:20px;text-align:center}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .card{background:#fff;color:#000;border-radius:18px;overflow:hidden;text-align:center;padding-bottom:16px}
-  .card-img{height:230px;background:#111;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .card-img .zcut{font-size:70px;font-weight:900}
-  .card-img .badge{border:2px solid #fff;padding:6px 10px;letter-spacing:3px;font-weight:900;margin-top:10px}
-  .price{font-size:20px;font-weight:900;margin:10px 0}
-  .card button{background:#000;color:#fff;border:none;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:700}
-  .cart-box{background:#111;border:1px solid #222;border-radius:16px;padding:20px}
-  input,select,textarea{width:100%;padding:13px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#000;color:#fff}
-  .pay-box{background:#fff;color:#000;border-radius:16px;padding:20px;margin-top:16px}
-  .pay-box label{display:block;background:#f2f2f2;padding:13px;border-radius:10px;margin:8px 0;font-weight:700}
-  .pay-note{background:#000;color:#fff;padding:12px;border-radius:10px;font-size:13px;margin-top:10px;display:none}
-  footer{text-align:center;padding:30px 20px;color:#888;font-size:13px;border-top:1px solid #222}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:#fff}
+/* TOP BAR */
+.topbar{background:#fff;color:#000;text-align:center;padding:8px;font-size:12px;letter-spacing:2px;font-weight:800}
+/* HEADER */
+header{position:sticky;top:0;z-index:100;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222}
+.logo{border:3px solid #fff;padding:4px 10px;font-size:26px;font-weight:900;letter-spacing:2px;line-height:1}
+.logo span{font-size:11px;letter-spacing:3px;display:block;text-align:center;font-weight:700}
+nav{display:flex;gap:16px;font-size:13px;font-weight:700;letter-spacing:1px}
+.cart-btn{background:#fff;color:#000;padding:8px 16px;border-radius:999px;font-weight:900}
+/* HERO */
+.hero{min-height:82vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;background:radial-gradient(circle at 50% 30%,#222 0%,#000 70%)}
+.hero .small{border:1px solid #fff;padding:6px 14px;border-radius:999px;font-size:11px;letter-spacing:3px;margin-bottom:20px}
+.hero h1{font-size:clamp(60px,18vw,150px);line-height:.85;letter-spacing:-2px;font-weight:900}
+.hero h1 span{display:block;font-size:clamp(16px,4vw,24px);letter-spacing:10px;margin-top:10px;font-weight:400;color:#aaa}
+.hero p{color:#aaa;margin:18px 0 26px;max-width:420px;line-height:1.6}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn1{background:#fff;color:#000;padding:15px 30px;border-radius:999px;font-weight:900;border:none;cursor:pointer}
+.btn2{background:transparent;color:#fff;padding:15px 30px;border-radius:999px;font-weight:700;border:1px solid #555;cursor:pointer}
+.marquee{background:#fff;color:#000;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:900;letter-spacing:2px;font-size:13px}
+.marquee span{display:inline-block;animation:mar 18s linear infinite}
+@keyframes mar{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* SECTION */
+.sec{padding:50px 20px;max-width:1100px;margin:auto}
+.sec h2{font-size:28px;letter-spacing:2px;margin-bottom:6px}
+.sec .sub{color:#888;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:#111;border:1px solid #222;border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#555}
+.card-img{height:260px;background:#1a1a1a;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.card-img .big{font-size:90px;font-weight:900;line-height:1}
+.card-img .badge{border:2px solid #fff;padding:5px 10px;letter-spacing:3px;font-weight:900;margin-top:8px;font-size:13px}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:#000;font-size:11px;font-weight:900;padding:5px 10px;border-radius:999px}
+.card-body{padding:18px;text-align:center}
+.card-body h3{font-size:18px;letter-spacing:1px}
+.card-body p{color:#888;font-size:13px;margin:6px 0}
+.price{font-size:22px;font-weight:900;margin:10px 0}
+.old{color:#666;text-decoration:line-through;font-size:14px;font-weight:400;margin-left:6px}
+.size-row{display:flex;gap:6px;justify-content:center;margin:10px 0}
+.size-row button{background:#222;color:#fff;border:1px solid #333;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:700}
+.size-row button.active{background:#fff;color:#000}
+.add-btn{width:100%;background:#fff;color:#000;border:none;padding:13px;border-radius:999px;font-weight:900;cursor:pointer;margin-top:6px}
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:10px}
+.why div{background:#111;border:1px solid #222;border-radius:16px;padding:18px;text-align:center}
+.why b{font-size:22px;display:block;margin-bottom:6px}
+.why span{color:#888;font-size:13px}
+/* CART + CHECKOUT */
+.cart-box{background:#111;border:1px solid #222;border-radius:20px;padding:20px}
+.cart-item{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #222}
+input,textarea,select{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:1px solid #333;background:#111;color:#fff;outline:none}
+.pay{background:#fff;color:#000;border-radius:20px;padding:20px;margin-top:14px}
+.pay label{display:flex;align-items:center;gap:10px;background:#f1f1f1;padding:14px;border-radius:12px;margin:8px 0;font-weight:800;cursor:pointer}
+.pay label input{width:auto;margin:0}
+.pay-note{background:#000;color:#fff;padding:12px;border-radius:10px;font-size:13px;display:none;margin-top:8px}
+.order-btn{width:100%;background:#fff;color:#000;padding:16px;border:none;border-radius:999px;font-weight:900;font-size:16px;cursor:pointer;margin-top:14px}
+footer{border-top:1px solid #222;padding:40px 20px;text-align:center;color:#777;font-size:13px;line-height:1.8}
+footer b{color:#fff;font-size:20px;letter-spacing:3px}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;font-weight:900;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 </style>
 </head>
 <body>
-<header><div class="logo">Z ZUXO</div><nav><a href="#shop">SHOP</a><a href="#cart">CART (<span id="cartCount">0</span>)</a><a href="#checkout">CHECKOUT</a></nav></header>
-<div class="hero"><h1>Z<br>ZUXO</h1><p>ESSENTIALS IN BLACK • CUT DIFFERENT</p><button class="btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">SHOP NOW →</button></div>
-<div class="section" id="shop"><h2>SHOP THE COLLECTION</h2><div class="grid">
-<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO T-SHIRT</h3><p>Oversized • Black</p><div class="price">৳ 1,250</div><select id="size1"><option>S</option><option>M</option><option>L</option><option>XL</option></select><br><br><button onclick="addToCart('ZUXO T-Shirt',1250,document.getElementById('size1').value)">ADD TO CART</button></div>
-<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO HOODIE</h3><p>Premium • Black</p><div class="price">৳ 2,800</div><select id="size2"><option>S</option><option>M</option><option>L</option><option>XL</option></select><br><br><button onclick="addToCart('ZUXO Hoodie',2800,document.getElementById('size2').value)">ADD TO CART</button></div>
-<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO SNEAKER</h3><p>Black / White</p><div class="price">৳ 4,500</div><select id="size3"><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select><br><br><button onclick="addToCart('ZUXO Sneaker',4500,document.getElementById('size3').value)">ADD TO CART</button></div>
-</div></div>
-<div class="section" id="cart"><h2>YOUR CART</h2><div class="cart-box"><div id="cartItems">Cart এখনো খালি।</div><div style="display:flex;justify-content:space-between;font-weight:900;margin-top:14px"><span>Total:</span><span id="total">৳ 0</span></div></div></div>
-<div class="section" id="checkout"><h2>CHECKOUT</h2><input id="name" placeholder="তোমার নাম *"><input id="phone" placeholder="মোবাইল নাম্বার *"><textarea id="address" placeholder="ফুল ঠিকানা *"></textarea>
-<div class="pay-box"><h3>PAYMENT METHOD</h3>
-<label><input type="radio" name="pay" value="Cash on Delivery" checked onclick="showPay('cod')"> Cash on Delivery</label>
-<label><input type="radio" name="pay" value="bKash" onclick="showPay('bkash')"> bKash - 01333088194</label>
-<label><input type="radio" name="pay" value="Nagad" onclick="showPay('nagad')"> Nagad - 01333088194</label>
-<div id="pay-cod" class="pay-note" style="display:block">Cash on Delivery: হাতে পেয়ে টাকা দিবা।</div>
-<div id="pay-bkash" class="pay-note">bKash: 01333088194 - Send Money করে TrxID দাও।</div>
-<div id="pay-nagad" class="pay-note">Nagad: 01333088194 - Send Money করে TrxID দাও।</div>
-<input id="trxid" placeholder="bKash / Nagad TrxID"></div><br>
-<button class="btn btn-white" style="width:100%" onclick="placeOrder()">PLACE ORDER</button><p id="orderMsg" style="text-align:center;margin-top:14px;font-weight:700"></p></div>
-<footer>© 2026 ZUXO • WhatsApp: 01333088194</footer>
+<div class="topbar">FREE DELIVERY ৳2000+ • CASH ON DELIVERY ALL BANGLADESH</div>
+<header><div class="logo">ZIKO<span>.BD</span></div><nav><a href="#shop">SHOP</a><a href="#why">WHY ZIKO</a><a href="#checkout">CHECKOUT</a></nav><a href="#cart" class="cart-btn">CART (<span id="cartCount">0</span>)</a></header>
+
+<div class="hero">
+<div class="small">NEW DROP • 2026 COLLECTION</div>
+<h1>ZIKO<span>.BD • ESSENTIALS IN BLACK</span></h1>
+<p>Gucci টাইপ প্রিমিয়াম ফিল, বাংলাদেশের দামে। Oversized T-Shirt, Hoodie, Sneaker - সব Black, সব Premium.</p>
+<div class="hero-btns"><button class="btn1" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">SHOP NOW →</button><button class="btn2" onclick="document.getElementById('cart').scrollIntoView({behavior:'smooth'})">VIEW CART</button></div>
+</div>
+<div class="marquee"><span>ZIKO.BD • CUT DIFFERENT • FREE DELIVERY ৳2000+ • CASH ON DELIVERY • ZIKO.BD • CUT DIFFERENT • FREE DELIVERY ৳2000+ • CASH ON DELIVERY •&nbsp;</span></div>
+
+<div class="sec" id="shop"><h2>🔥 BEST SELLERS</h2><p class="sub">সবচেয়ে বেশি অর্ডার হওয়া ৩ টা প্রোডাক্ট</p><div class="grid" id="grid"></div></div>
+
+<div class="sec" id="why"><h2>WHY ZIKO.BD?</h2><p class="sub">অন্য পেজ থেকে কেন আলাদা?</p><div class="why"><div><b>✂️</b><span><b style="color:#fff;font-size:15px">CUT DIFFERENT</b><br>Premium Cutting, Oversized Fit</span></div><div><b>🚚</b><span><b style="color:#fff;font-size:15px">FAST DELIVERY</b><br>ঢাকায় ১-২ দিন, বাইরে ২-৩ দিন</span></div><div><b>💵</b><span><b style="color:#fff;font-size:15px">CASH ON DELIVERY</b><br>আগে প্রোডাক্ট দেখবা, তারপর টাকা</span></div><div><b>🔁</b><span><b style="color:#fff;font-size:15px">EASY EXCHANGE</b><br>সাইজ না মিললে ৭ দিনে চেঞ্জ</span></div></div></div>
+
+<div class="sec" id="cart"><h2>🛒 YOUR CART</h2><div class="cart-box"><div id="cartItems">Cart এখনো খালি - উপরে থেকে প্রোডাক্ট Add করো।</div><div style="display:flex;justify-content:space-between;font-weight:900;margin-top:16px;font-size:18px"><span>Total:</span><span id="total">৳ 0</span></div><p id="delNote" style="color:#888;font-size:13px;margin-top:6px"></p></div></div>
+
+<div class="sec" id="checkout"><h2>CHECKOUT</h2><p class="sub">২ মিনিটে অর্ডার কনফার্ম করো</p><input id="name" placeholder="তোমার নাম *"><input id="phone" placeholder="মোবাইল নাম্বার *"><textarea id="address" placeholder="ফুল ঠিকানা - বাসা / রোড / এলাকা / জেলা *"></textarea>
+<div class="pay"><h3 style="margin-bottom:10px">PAYMENT METHOD</h3>
+<label><input type="radio" name="pay" value="Cash on Delivery" checked onclick="showPay('cod')"> 💵 Cash on Delivery - হাতে পেয়ে টাকা দিবা</label>
+<label><input type="radio" name="pay" value="bKash" onclick="showPay('bkash')"> 📱 bKash - 01333088194</label>
+<label><input type="radio" name="pay" value="Nagad" onclick="showPay('nagad')"> 🧡 Nagad - 01333088194</label>
+<div id="pay-cod" class="pay-note" style="display:block">✅ COD: ডেলিভারি ম্যানকে টাকা দিবা।</div>
+<div id="pay-bkash" class="pay-note">📱 bKash Send Money: 01333088194 - TrxID টা নিচে দাও।</div>
+<div id="pay-nagad" class="pay-note">🧡 Nagad Send Money: 01333088194 - TrxID টা নিচে দাও।</div>
+<input id="trxid" placeholder="bKash / Nagad TrxID (যদি থাকে)" style="background:#f1f1f1;color:#000;border-color:#ddd"></div>
+<button class="order-btn" onclick="placeOrder()">PLACE ORDER → WHATSAPP এ কনফার্ম করো</button><p id="orderMsg" style="text-align:center;margin-top:14px;font-weight:700;color:#25D366"></p></div>
+
+<footer><b>ZIKO.BD</b><br>CUT DIFFERENT • MADE IN BANGLADESH<br>Instagram | TikTok | Facebook - @ziko.bd<br>WhatsApp: 01333088194 • Tongi, Dhaka<br>© 2026 ZIKO.BD - All Rights Reserved</footer>
+<a class="wa" href="https://wa.me/8801333088194?text=Hi%20ZIKO.BD!%20Order%20korte%20chai" target="_blank">💬 WhatsApp</a>
+
 <script>
+const products=[
+{id:1,name:'ZIKO Oversized T-Shirt',desc:'Oversized • 100% Cotton • Black',price:1250,old:1550,tag:'BEST SELLER',sizes:['S','M','L','XL']},
+{id:2,name:'ZIKO Premium Hoodie',desc:'Fleece Inside • Premium • Black',price:2800,old:3400,tag:'NEW DROP',sizes:['S','M','L','XL']},
+{id:3,name:'ZIKO Sneaker',desc:'Black / White • Premium Sole',price:4500,old:5200,tag:'LIMITED',sizes:['40','41','42','43','44']},
+];
+let selected={1:'M',2:'M',3:'42'};
 let cart=[];
-function addToCart(n,p,s){cart.push({name:n,price:p,size:s});renderCart();document.getElementById('cart').scrollIntoView({behavior:'smooth'});}
-function renderCart(){document.getElementById('cartCount').innerText=cart.length;if(cart.length===0){document.getElementById('cartItems').innerHTML='Cart এখনো খালি।';document.getElementById('total').innerText='৳ 0';return;}let h='',t=0;cart.forEach((it,i)=>{t+=it.price;h+=`<div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #222"><span>${it.name} - ${it.size}</span><span>৳ ${it.price}</span></div>`});document.getElementById('cartItems').innerHTML=h;let d=t>=2000?0:80;document.getElementById('total').innerText='৳ '+(t+d);}
+function renderProducts(){
+let h='';
+products.forEach(p=>{
+h+=`<div class="card"><div class="card-img"><span class="tag">${p.tag}</span><div class="big">Z</div><div class="badge">ZIKO.BD</div></div><div class="card-body"><h3>${p.name}</h3><p>${p.desc}</p><div class="price">৳ ${p.price.toLocaleString()} <span class="old">৳ ${p.old.toLocaleString()}</span></div><div class="size-row">${p.sizes.map(s=>`<button class="${selected[p.id]===s?'active':''}" onclick="pick(${p.id},'${s}',this)">${s}</button>`).join('')}</div><button class="add-btn" onclick="addToCart(${p.id})">ADD TO CART +</button></div></div>`;
+});
+document.getElementById('grid').innerHTML=h;
+}
+function pick(id,s,el){selected[id]=s;el.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('active'));el.classList.add('active');}
+function addToCart(id){let p=products.find(x=>x.id===id);cart.push({name:p.name,price:p.price,size:selected[id]});renderCart();document.getElementById('cart').scrollIntoView({behavior:'smooth'});}
+function renderCart(){
+document.getElementById('cartCount').innerText=cart.length;
+if(cart.length===0){document.getElementById('cartItems').innerHTML='Cart এখনো খালি - উপরে থেকে প্রোডাক্ট Add করো।';document.getElementById('total').innerText='৳ 0';document.getElementById('delNote').innerText='';return;}
+let h='',t=0;
+cart.forEach((it,i)=>{t+=it.price;h+=`<div class="cart-item"><span><b>${it.name}</b><br><small style="color:#888">Size: ${it.size}</small></span><span>৳ ${it.price} <button onclick="removeItem(${i})" style="background:#222;color:#fff;border:none;padding:6px 10px;border-radius:8px;cursor:pointer;margin-left:6px">✕</button></span></div>`});
+document.getElementById('cartItems').innerHTML=h;
+let d=t>=2000?0:80;
+document.getElementById('total').innerText='৳ '+(t+d).toLocaleString()+(d===0?' (FREE Delivery)':'');
+document.getElementById('delNote').innerText=d===0?'🎉 তুমি FREE Delivery পাইছো!':'আর ৳ '+(2000-t)+' টাকার নিলে FREE Delivery পাবা!';
+}
+function removeItem(i){cart.splice(i,1);renderCart();}
 function showPay(t){document.querySelectorAll('.pay-note').forEach(e=>e.style.display='none');document.getElementById('pay-'+t).style.display='block';}
-function placeOrder(){let n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),a=document.getElementById('address').value.trim(),pay=document.querySelector('input[name="pay"]:checked').value,trx=document.getElementById('trxid').value.trim();if(cart.length===0)return alert('আগে Cart এ প্রোডাক্ট নাও!');if(!n||!p||!a)return alert('নাম, ফোন, ঠিকানা দাও!');if((pay==='bKash'||pay==='Nagad')&&!trx)return alert(pay+' TrxID দাও!');let msg=`অর্ডার কনফার্ম! ${n} - ${document.getElementById('total').innerText} - Payment: ${pay} ${trx?'- TrxID: '+trx:''}`;document.getElementById('orderMsg').innerText=msg;window.open('https://wa.me/8801333088194?text='+encodeURIComponent(msg+' | Address: '+a+' | Phone: '+p),'_blank');cart=[];renderCart();}
+function placeOrder(){let n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),a=document.getElementById('address').value.trim(),pay=document.querySelector('input[name="pay"]:checked').value,trx=document.getElementById('trxid').value.trim();if(cart.length===0)return alert('আগে Cart এ প্রোডাক্ট নাও!');if(!n||!p||!a)return alert('নাম, ফোন, ঠিকানা দাও!');if((pay==='bKash'||pay==='Nagad')&&!trx)return alert(pay+' TrxID দাও!');let msg=`✅ ZIKO.BD ORDER! ${n} - ${cart.map(c=>c.name+'('+c.size+')').join(', ')} - ${document.getElementById('total').innerText} - Payment: ${pay} ${trx?'- TrxID: '+trx:''}`;document.getElementById('orderMsg').innerText=msg;window.open('https://wa.me/8801333088194?text='+encodeURIComponent(msg+' | Address: '+a+' | Phone: '+p),'_blank');cart=[];renderCart();}
+renderProducts();renderCart();
 </script>
 </body>
 </html>
