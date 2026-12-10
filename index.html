@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZUXO - Essentials In Black</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#000;color:#fff}
+  header{position:sticky;top:0;background:#000;border-bottom:1px solid #222;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:28px;font-weight:900;letter-spacing:4px}
+  nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
+  .hero{padding:70px 20px;text-align:center;background:#fff;color:#000}
+  .hero h1{font-size:52px;letter-spacing:8px;line-height:1}
+  .btn{background:#000;color:#fff;padding:14px 28px;border:none;font-weight:700;cursor:pointer;border-radius:999px}
+  .btn-white{background:#fff;color:#000;border:2px solid #000}
+  .section{padding:40px 20px;max-width:1100px;margin:auto}
+  .section h2{font-size:26px;letter-spacing:3px;margin-bottom:20px;text-align:center}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;color:#000;border-radius:18px;overflow:hidden;text-align:center;padding-bottom:16px}
+  .card-img{height:230px;background:#111;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .card-img .zcut{font-size:70px;font-weight:900}
+  .card-img .badge{border:2px solid #fff;padding:6px 10px;letter-spacing:3px;font-weight:900;margin-top:10px}
+  .price{font-size:20px;font-weight:900;margin:10px 0}
+  .card button{background:#000;color:#fff;border:none;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:700}
+  .cart-box{background:#111;border:1px solid #222;border-radius:16px;padding:20px}
+  input,select,textarea{width:100%;padding:13px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#000;color:#fff}
+  .pay-box{background:#fff;color:#000;border-radius:16px;padding:20px;margin-top:16px}
+  .pay-box label{display:block;background:#f2f2f2;padding:13px;border-radius:10px;margin:8px 0;font-weight:700}
+  .pay-note{background:#000;color:#fff;padding:12px;border-radius:10px;font-size:13px;margin-top:10px;display:none}
+  footer{text-align:center;padding:30px 20px;color:#888;font-size:13px;border-top:1px solid #222}
+</style>
+</head>
+<body>
+<header><div class="logo">Z ZUXO</div><nav><a href="#shop">SHOP</a><a href="#cart">CART (<span id="cartCount">0</span>)</a><a href="#checkout">CHECKOUT</a></nav></header>
+<div class="hero"><h1>Z<br>ZUXO</h1><p>ESSENTIALS IN BLACK • CUT DIFFERENT</p><button class="btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">SHOP NOW →</button></div>
+<div class="section" id="shop"><h2>SHOP THE COLLECTION</h2><div class="grid">
+<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO T-SHIRT</h3><p>Oversized • Black</p><div class="price">৳ 1,250</div><select id="size1"><option>S</option><option>M</option><option>L</option><option>XL</option></select><br><br><button onclick="addToCart('ZUXO T-Shirt',1250,document.getElementById('size1').value)">ADD TO CART</button></div>
+<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO HOODIE</h3><p>Premium • Black</p><div class="price">৳ 2,800</div><select id="size2"><option>S</option><option>M</option><option>L</option><option>XL</option></select><br><br><button onclick="addToCart('ZUXO Hoodie',2800,document.getElementById('size2').value)">ADD TO CART</button></div>
+<div class="card"><div class="card-img"><div class="zcut">Z</div><div class="badge">ZUXO</div></div><h3>ZUXO SNEAKER</h3><p>Black / White</p><div class="price">৳ 4,500</div><select id="size3"><option>40</option><option>41</option><option>42</option><option>43</option><option>44</option></select><br><br><button onclick="addToCart('ZUXO Sneaker',4500,document.getElementById('size3').value)">ADD TO CART</button></div>
+</div></div>
+<div class="section" id="cart"><h2>YOUR CART</h2><div class="cart-box"><div id="cartItems">Cart এখনো খালি।</div><div style="display:flex;justify-content:space-between;font-weight:900;margin-top:14px"><span>Total:</span><span id="total">৳ 0</span></div></div></div>
+<div class="section" id="checkout"><h2>CHECKOUT</h2><input id="name" placeholder="তোমার নাম *"><input id="phone" placeholder="মোবাইল নাম্বার *"><textarea id="address" placeholder="ফুল ঠিকানা *"></textarea>
+<div class="pay-box"><h3>PAYMENT METHOD</h3>
+<label><input type="radio" name="pay" value="Cash on Delivery" checked onclick="showPay('cod')"> Cash on Delivery</label>
+<label><input type="radio" name="pay" value="bKash" onclick="showPay('bkash')"> bKash - 01333088194</label>
+<label><input type="radio" name="pay" value="Nagad" onclick="showPay('nagad')"> Nagad - 01333088194</label>
+<div id="pay-cod" class="pay-note" style="display:block">Cash on Delivery: হাতে পেয়ে টাকা দিবা।</div>
+<div id="pay-bkash" class="pay-note">bKash: 01333088194 - Send Money করে TrxID দাও।</div>
+<div id="pay-nagad" class="pay-note">Nagad: 01333088194 - Send Money করে TrxID দাও।</div>
+<input id="trxid" placeholder="bKash / Nagad TrxID"></div><br>
+<button class="btn btn-white" style="width:100%" onclick="placeOrder()">PLACE ORDER</button><p id="orderMsg" style="text-align:center;margin-top:14px;font-weight:700"></p></div>
+<footer>© 2026 ZUXO • WhatsApp: 01333088194</footer>
+<script>
+let cart=[];
+function addToCart(n,p,s){cart.push({name:n,price:p,size:s});renderCart();document.getElementById('cart').scrollIntoView({behavior:'smooth'});}
+function renderCart(){document.getElementById('cartCount').innerText=cart.length;if(cart.length===0){document.getElementById('cartItems').innerHTML='Cart এখনো খালি।';document.getElementById('total').innerText='৳ 0';return;}let h='',t=0;cart.forEach((it,i)=>{t+=it.price;h+=`<div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #222"><span>${it.name} - ${it.size}</span><span>৳ ${it.price}</span></div>`});document.getElementById('cartItems').innerHTML=h;let d=t>=2000?0:80;document.getElementById('total').innerText='৳ '+(t+d);}
+function showPay(t){document.querySelectorAll('.pay-note').forEach(e=>e.style.display='none');document.getElementById('pay-'+t).style.display='block';}
+function placeOrder(){let n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),a=document.getElementById('address').value.trim(),pay=document.querySelector('input[name="pay"]:checked').value,trx=document.getElementById('trxid').value.trim();if(cart.length===0)return alert('আগে Cart এ প্রোডাক্ট নাও!');if(!n||!p||!a)return alert('নাম, ফোন, ঠিকানা দাও!');if((pay==='bKash'||pay==='Nagad')&&!trx)return alert(pay+' TrxID দাও!');let msg=`অর্ডার কনফার্ম! ${n} - ${document.getElementById('total').innerText} - Payment: ${pay} ${trx?'- TrxID: '+trx:''}`;document.getElementById('orderMsg').innerText=msg;window.open('https://wa.me/8801333088194?text='+encodeURIComponent(msg+' | Address: '+a+' | Phone: '+p),'_blank');cart=[];renderCart();}
+</script>
+</body>
+</html>
